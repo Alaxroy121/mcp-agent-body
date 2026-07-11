@@ -1,0 +1,37 @@
+{
+  "name": "mcp-agent-body",
+  "version": "1.0.0",
+  "description": "MCP Agent Body - File, Shell, Git & Web tools for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "mcp-agent-body": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "agent",
+    "ai",
+    "tools",
+    "filesystem",
+    "shell",
+    "git"
+  ],
+  "author": "Jarvis",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "telegraf": "^4.16.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "types": "./dist/index.d.ts"
+}
